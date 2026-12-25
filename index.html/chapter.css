@@ -1,0 +1,168 @@
+
+.chapter-nav {
+    position: relative;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    border-bottom: 1px solid rgba(217,182,107,.15);
+}
+
+.chapter-nav a {
+    color: var(--gold);
+    font-size: 13px;
+}
+
+.chapter-nav span {
+    color: #9eaa9e;
+    font-family: 'Playfair Display', serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    direction: ltr;
+}
+
+.letter-page {
+    min-height: 100vh;
+    padding: 70px 20px;
+    text-align: center;
+    background: radial-gradient(ellipse at center, #123b2b, #06150f 75%);
+    position: relative;
+    z-index: 1;
+}
+
+.letter-decoration {
+    color: var(--gold);
+    font-size: 30px;
+    letter-spacing: 12px;
+    margin-bottom: 25px;
+}
+
+.chapter-label {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 12px;
+    letter-spacing: 5px;
+    direction: ltr;
+    display: block;
+}
+
+.letter-page h1 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold-light);
+    font-size: clamp(35px, 7vw, 60px);
+    margin: 15px 0;
+    direction: ltr;
+}
+
+.letter-card {
+    max-width: 750px;
+    margin: 45px auto;
+    padding: 45px 40px;
+    text-align: right;
+    background: rgba(12, 40, 28, .8);
+    border: 1px solid rgba(217,182,107,.45);
+    box-shadow: 0 20px 60px rgba(0,0,0,.3);
+    position: relative;
+}
+
+.letter-top {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    direction: ltr;
+    text-align: left;
+    margin-bottom: 35px;
+}
+
+.letter-card h2 {
+    color: var(--gold-light);
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+.letter-card p {
+    color: #e1e6df;
+    font-size: 16px;
+    line-height: 2.5;
+    margin-bottom: 22px;
+}
+
+.letter-signature {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    direction: ltr;
+    text-align: left;
+    font-size: 18px;
+    line-height: 2;
+    margin-top: 40px;
+}
+
+.chapter-navigation {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.chapter-navigation a {
+    padding: 12px 25px;
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.chapter-navigation a:hover {
+    background: var(--gold);
+    color: #071b15;
+}
+
+@media(max-width: 600px) {
+    .letter-card {
+        padding: 30px 22px;
+    }
+
+    .letter-card p {
+        font-size: 14px;
+    }
+
+    .chapter-nav {
+        padding: 20px 5%;
+    }
+
+    .chapter-nav span {
+        font-size: 9px;
+    }
+}
+
+/* CHAPTER 03 LOVE PAGE */
+
+.love-page {
+    background:
+        radial-gradient(ellipse at center, #3b1920, #160b10 65%, #07150f);
+}
+
+.love-page .letter-card {
+    background: rgba(37, 17, 23, .88);
+    border-color: rgba(217, 182, 107, .45);
+    box-shadow: 0 20px 70px rgba(0,0,0,.4);
+}
+
+.love-page .letter-card h2 {
+    color: #f0c5a0;
+}
+
+.love-page .letter-card p {
+    line-height: 2.7;
+}
+
+.final-love {
+    text-align: center;
+    color: #e9c47c !important;
+    font-size: 23px !important;
+    line-height: 2 !important;
+    margin-top: 45px;
+    text-shadow: 0 0 20px rgba(217,182,107,.25);
+}
